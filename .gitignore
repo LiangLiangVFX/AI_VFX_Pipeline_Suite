@@ -5,15 +5,21 @@
 *.zip
 *.rar
 
-# 2. 忽略四大引擎超过 100MB 的模型权重文件
+# 2. 忽略各引擎大体积模型权重文件
 /matanyone2/pretrained_models/*.pth
 /rvm/models/*.pth
 /birefnet/models/**/*.safetensors
 /birefnet/models/**/*.pth
 /sam2matting/checkpoints/*.pt
 /depth_pro/checkpoints/*.pt
+/corridorkey/weights/*
+/corridorkey/vfms/**/*
+!/corridorkey/weights/.gitkeep
+!/corridorkey/vfms/**/.gitkeep
 *.ckpt
 *.safetensors
+*.pt
+*.npz
 
 # 3. 忽略缓存与临时文件
 __pycache__/
@@ -23,3 +29,4 @@ Thumbs.db
 .DS_Store
 _run_ai_progress.bat
 _temp_sam2_frames/
+_temp_corridorkey/
