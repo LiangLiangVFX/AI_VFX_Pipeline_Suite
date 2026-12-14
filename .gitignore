@@ -24,6 +24,7 @@
 # 3. 忽略缓存与临时文件
 __pycache__/
 *.py[cod]
+/birefnet/models/**/.cache/
 *.egg-info/
 Thumbs.db
 .DS_Store

@@ -13,6 +13,7 @@ def get_matanyone2_model(ckpt_path, device=None) -> MatAnyone2:
     
     with open_dict(cfg):
         cfg['weights'] = ckpt_path
+        cfg.model.pretrained_resnet = False
 
     # Load the network weights
     if device is not None:
